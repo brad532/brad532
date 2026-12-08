@@ -1,0 +1,12 @@
+{
+  "name": "brado-streams",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @brado/web",
+    "dev:mobile": "npm run start --workspace @brado/mobile",
+    "build:web": "npm run build --workspace @brado/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
